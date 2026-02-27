@@ -1,0 +1,6 @@
+@Cinepool.Application_HostAddress = http://localhost:5094
+
+GET {{Cinepool.Application_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
